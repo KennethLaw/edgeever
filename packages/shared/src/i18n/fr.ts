@@ -1203,10 +1203,6 @@ export const fr = {
     }
   },
   notebookTree: {
-    copyId: "Copier l’identifiant du carnet",
-    copyIdAfterSync: "Synchronisez pour copier l’identifiant du carnet",
-    idCopied: "Identifiant du carnet copié : {{id}}",
-    idCopyFailed: "Impossible de copier l’identifiant du carnet.",
     dragNotebook: "Déplacer le carnet « {{name}} »",
     expandCollapse: "Développer/réduire",
     collapse: "Réduire {{name}}",

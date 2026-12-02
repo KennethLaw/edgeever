@@ -1203,10 +1203,6 @@ export const de = {
     }
   },
   "notebookTree": {
-    "copyId": "Notizbuch-ID kopieren",
-    "copyIdAfterSync": "Zum Kopieren der Notizbuch-ID synchronisieren",
-    "idCopied": "Notizbuch-ID kopiert: {{id}}",
-    "idCopyFailed": "Notizbuch-ID konnte nicht kopiert werden.",
     "dragNotebook": "Notizbuch „{{name}}“ verschieben",
     "expandCollapse": "Ausklappen/Einklappen",
     "collapse": "{{name}} einklappen",
